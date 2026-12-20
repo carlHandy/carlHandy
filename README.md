@@ -8,6 +8,7 @@ Most of my work is systems design and hands-on engineering: TypeScript, Go and P
 
 - [PitchIn](https://gopitchin.com): a crowdfunding platform for Guyana and emerging markets. People raise money for medical bills, funerals, churches, schools and community causes, paid directly through Mobile Money Guyana (MMG).
 - [AnchorDiff](https://github.com/carlHandy/anchordiff): a Chrome and Firefox extension that remembers where you stopped reading on web pages and PDFs, and tells you what changed since you left. Local only: no backend, no accounts, no telemetry. On the [Chrome Web Store](https://chromewebstore.google.com/detail/anchordiff/pbpngfmceiiejkmbkjbiahbmdllfinbf).
+- [MMG SDK](https://mmg-sdk.wetechnologygroup.com/sdks): typed client libraries for the Mobile Money Guyana API in TypeScript/Node.js and Python, generated from the OpenAPI spec. `npm install mobile-money-sdk`.
 - [MMG Payment Gateway for WooCommerce](https://github.com/Kalpa-Services/mmg-wp-plugin): lets WordPress stores in Guyana take Mobile Money Guyana payments. [Docs](https://mmg-plugin.kalpa.dev).
 - [go-tinyproxy](https://github.com/carlHandy/go-tinyproxy): a secure, performant web server and reverse proxy written in Go. [Docs](https://tinyproxy.handy.gy).
 - [wpnix](https://github.com/Kalpa-Services/wpnix): a CLI that sets up WordPress and an Nginx server block on Ubuntu.
